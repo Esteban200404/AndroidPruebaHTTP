@@ -1,10 +1,10 @@
-# 🌤️ AppHTTP - Cliente REST de Estado del Tiempo (Ejercicio No. 2)
+# AppHTTP - Cliente REST de Estado del Tiempo (Ejercicio No. 2)
 
 Aplicación nativa para Android desarrollada en **Kotlin** con **Jetpack Compose** que consume un servicio web de arquitectura **REST** para consultar y presentar la información meteorológica en tiempo real proveniente de la API pública de **Open-Meteo**.
 
 ---
 
-## 📌 Descripción del Proyecto
+##  Descripción del Proyecto
 
 Este proyecto corresponde a la implementación del **Ejercicio No. 2**, cuyo objetivo principal es establecer una comunicación de red HTTP con un servicio web REST, procesar la respuesta en formato **JSON** y reflejar los datos en una interfaz gráfica siguiendo el diagrama esquemático establecido:
 
@@ -14,7 +14,7 @@ Este proyecto corresponde a la implementación del **Ejercicio No. 2**, cuyo obj
 
 ---
 
-## 🏗️ Arquitectura y Tecnologías
+##  Arquitectura y Tecnologías
 
 La aplicación implementa el patrón de arquitectura **MVVM (Model-View-ViewModel)** recomendado por Google, garantizando la separación de responsabilidades y la supervivencia de los datos ante cambios de configuración de la pantalla.
 
@@ -29,7 +29,7 @@ La aplicación implementa el patrón de arquitectura **MVVM (Model-View-ViewMode
 
 ---
 
-## 📁 Estructura del Código
+##  Estructura del Código
 
 ```text
 com.example.apphttp/
@@ -48,7 +48,7 @@ com.example.apphttp/
 
 ---
 
-## ⚙️ Descripción de Componentes y Funciones
+##  Descripción de Componentes y Funciones
 
 ### 1. Capa de Red y Datos (`data/`)
 
@@ -80,7 +80,7 @@ com.example.apphttp/
 
 ---
 
-## 🚀 Cómo Ejecutar el Proyecto
+##  Cómo Ejecutar el Proyecto
 
 1. Clona el repositorio en tu equipo local:
    ```bash
@@ -93,7 +93,7 @@ com.example.apphttp/
 
 ---
 
-## 🌐 Permisos Requeridos
+##Permisos Requeridos
 
 La aplicación requiere acceso a Internet para conectarse con el servicio REST, declarado en `AndroidManifest.xml`:
 ```xml
